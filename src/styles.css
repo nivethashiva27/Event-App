@@ -1,0 +1,23 @@
+/* styles.css */
+.logo-one {
+  font-family: "Great Vibes", serif;
+  font-size: 2.1rem;
+  background: linear-gradient(90deg, #7cc0ff 0%, #b94bd8 50%, #ff3b88 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  line-height: 0.9;
+}
+
+.logo-event {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-top: -4px;
+  color: #111827;
+}
+
+/* small underline animation style for active link */
+.nav-underline {
+  transition: width 180ms ease;
+}
